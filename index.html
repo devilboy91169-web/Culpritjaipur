@@ -22,7 +22,7 @@
 body{background:radial-gradient(1200px 600px at 50% -10%,#2a2112,transparent 60%),var(--bg);color:var(--text);font-family:'Manrope',system-ui,sans-serif;line-height:1.6;min-height:100vh;overflow-x:hidden;padding-top:var(--nh)}
 h1,h2,h3,.num{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.05}
 a{color:inherit}.wrap{max-width:1000px;margin:0 auto;padding:0 20px}img,video{max-width:100%}
-.loader{position:fixed;inset:0;z-index:100;background:#000;display:flex;align-items:center;justify-content:center;font:italic 500 40px 'Cormorant Garamond',serif;letter-spacing:.2em;color:var(--acc2);animation:ld 1.4s ease forwards;pointer-events:none}@keyframes ld{0%,55%{opacity:1}100%{opacity:0;visibility:hidden}}
+.loader{position:fixed;inset:0;z-index:100;background:#000;display:flex;align-items:center;justify-content:center;font:italic 500 40px 'Cormorant Garamond',serif;letter-spacing:.2em;color:var(--acc2);animation:ld 1s ease forwards;pointer-events:none}@keyframes ld{0%,45%{opacity:1}100%{opacity:0;visibility:hidden}}
 nav.top{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(0,0,0,.72);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 nav.top .wrap{height:var(--nh);display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{font:500 24px 'Cormorant Garamond',serif;letter-spacing:.1em;color:var(--acc2);text-decoration:none;white-space:nowrap}.brand b{color:var(--acc);font-weight:700}
@@ -31,7 +31,7 @@ nav.top .wrap{height:var(--nh);display:flex;align-items:center;justify-content:s
 .burger{display:flex;flex-direction:column;gap:5px;background:none;border:1px solid var(--line);border-radius:12px;width:46px;height:44px;align-items:center;justify-content:center;cursor:pointer}.burger i{display:block;width:20px;height:2px;background:var(--acc2);transition:transform .3s,opacity .3s}.burger.on i:nth-child(1){transform:translateY(7px) rotate(45deg)}.burger.on i:nth-child(2){opacity:0}.burger.on i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 .menu{position:fixed;left:0;right:0;top:calc(var(--nh) + env(safe-area-inset-top,0px));z-index:39;background:rgba(0,0,0,.97);padding:10px 20px 24px;border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.3s}.menu.on{transform:none;opacity:1;visibility:visible}
 .menu a{display:block;padding:14px 4px;border-bottom:1px solid var(--line);font:500 28px 'Cormorant Garamond',serif;text-decoration:none;color:var(--mute)}.menu a.on{color:var(--acc2);border-left:3px solid var(--acc);padding-left:14px}
-@media(min-width:1000px){.tabs{display:flex}.burger,.menu{display:none}}
+@media(min-width:1240px){.tabs{display:flex}.burger,.menu{display:none}nav.top .wrap{max-width:1280px}}
 .pane{display:none}.pane.on{display:block;animation:in .55s ease}@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;padding:14px 30px;min-height:48px;border-radius:999px;background:var(--grad);color:#1a1405;font:700 15px 'Manrope',sans-serif;text-decoration:none;transition:transform .2s,box-shadow .2s;text-align:center}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(212,175,55,.38)}
@@ -63,7 +63,7 @@ input[type=checkbox]{width:20px;height:20px;padding:0;accent-color:var(--acc)}.c
 .fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:45;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 28px rgba(37,211,102,.45);animation:fb 2.6s ease-in-out infinite}@keyframes fb{50%{transform:translateY(-5px)}}
 .toasts{position:fixed;left:12px;right:12px;top:calc(var(--nh) + 12px + env(safe-area-inset-top,0px));z-index:90;display:grid;gap:8px;pointer-events:none}.toast{max-width:460px;margin:0 auto;width:100%;padding:14px 16px;border-radius:14px;background:#14110a;border:1px solid var(--acc);box-shadow:0 10px 40px rgba(0,0,0,.5);animation:in .35s}.toast.err{border-color:#ff7b8a}
 details{padding:16px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font:600 24px 'Cormorant Garamond',serif;color:var(--acc2);list-style:none}summary::after{content:'+';float:right;color:var(--acc)}details[open] summary::after{content:'−'}details p{margin-top:8px;color:var(--mute)}
-footer.f{border-top:1px solid var(--line);padding:46px 0 90px;background:linear-gradient(transparent,rgba(212,175,55,.05))}footer.f .cols{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}footer.f a{display:block;color:var(--mute);text-decoration:none;padding:4px 0}footer.f a:hover{color:var(--acc2)}
+footer.f{border-top:1px solid var(--line);padding:46px 0 90px;background:linear-gradient(transparent,rgba(212,175,55,.05))}footer.f .cols{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}footer.f .lk a{display:block;color:var(--mute);text-decoration:none;padding:5px 0;transition:color .2s}footer.f .lk a:hover,footer.f .lk a.on{color:var(--acc2)}
 .err{color:#ff9b8a;margin-top:10px}.ok{color:#9be59b}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}.loader{display:none}}
 .nr{display:flex;align-items:center;gap:10px}.nbtn{padding:10px 22px;min-height:42px;font-size:14px;letter-spacing:.04em}
@@ -82,9 +82,34 @@ footer.f{position:relative;z-index:1;padding-bottom:calc(110px + env(safe-area-i
 @media(max-width:700px){.band{margin-top:34px}.band .btn{width:100%}.big{padding:17px 28px}}
 @media(max-width:380px){.brand{font-size:16px;letter-spacing:.04em}.nbtn{padding:8px 12px;font-size:12.5px}.burger{width:42px;height:42px}.nr{gap:6px}nav.top .wrap{gap:8px}}
 .flegal{margin-top:30px;font-size:13px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;color:var(--mute)}.flegal a{display:inline;padding:0;color:var(--acc2)}
+/* ---- refinement pass ---- */
+html{scroll-padding-top:calc(var(--nh) + 12px);scrollbar-width:thin;scrollbar-color:#6b5a1f #000}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overscroll-behavior-y:none}
+::selection{background:rgba(212,175,55,.35)}h1:focus,h2:focus{outline:none}
+.glass,.facts{backdrop-filter:none;-webkit-backdrop-filter:none}
+nav.top{transition:background .3s,box-shadow .3s}nav.top.sc{background:rgba(0,0,0,.92);box-shadow:0 8px 30px rgba(0,0,0,.45)}
+.btn{transition:transform .2s,box-shadow .2s,border-color .2s,background .2s}.btn:active{transform:scale(.97)}
+.tix.rv{transition:opacity .7s ease,transform .7s ease,border-color .25s,box-shadow .25s}
+.tix.rv.done{transition:transform .25s,border-color .25s,box-shadow .25s}.rv.done{transition-delay:0s!important}
+.tix .btn{width:100%}
+h2.t::after{content:'';display:block;width:56px;height:2px;margin-top:12px;border-radius:2px;background:var(--grad)}
+.cta-note{color:var(--mute);font-size:13px;margin-top:14px}
+@media(hover:none){.btn:hover{transform:none;box-shadow:none}.tix:hover{transform:none}.btn.ghost:hover{border-color:var(--line)}}
+@media(max-width:700px){section.s{padding:42px 0}.hero{padding:56px 0 44px}.hero .arch{opacity:.16}.facts b{font-size:19px}.cd{gap:8px}.ev .bd{padding:18px}.soon{padding:44px 16px}}
+@media(min-width:1240px){.tabs a{padding:22px 11px}}
+/* footer + contact refinement */
+.btn.sm{padding:10px 18px;min-height:40px;font-size:13px}
+.soc{display:flex;gap:10px;margin:18px 0 4px}.soc a{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--acc2);text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+.soc a:hover{border-color:var(--acc);background:rgba(212,175,55,.1);transform:translateY(-2px)}.soc svg{width:20px;height:20px}
+.fcol .btn{margin-top:2px}.fshare{margin-top:18px}.fshare small{display:block;color:var(--mute);margin-bottom:8px;letter-spacing:.08em;text-transform:uppercase;font-size:11px}
+footer.f .cols b.h{display:block;margin-bottom:8px;color:var(--text);letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+@media(min-width:900px){footer.f .cols{grid-template-columns:1.3fr 1fr 1.2fr}}
+footer.f .flegal{margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+.crow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;border-top:1px solid var(--line);flex-wrap:wrap}.crow small{color:var(--mute);letter-spacing:.08em;text-transform:uppercase;font-size:11px}.crow a,.crow span{color:var(--acc2);text-decoration:none;word-break:break-all}.crow a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
+<noscript><p style="padding:110px 20px;text-align:center;color:#f2ede2;font-family:system-ui,sans-serif">Please turn on JavaScript to view this website.<br><br><a style="color:#f3dc8a" href="https://docs.google.com/forms/d/e/1FAIpQLSfxDSMcXiTs2GmqkT7l2Pwl9VXXZpomT0JMRaPKaPQ1rGOjvA/viewform?usp=dialog" rel="noopener noreferrer">Book Now</a></p></noscript>
 <div class="loader" aria-hidden="true"><span>CULPRIT</span></div>
 <nav class="top"><div class="wrap"><a class="brand" href="#home">CULPRIT <b>JAIPUR</b></a><div class="tabs" id="tabs"></div><div class="nr"><a class="btn nbtn bk" href="https://docs.google.com/forms/d/e/1FAIpQLSfxDSMcXiTs2GmqkT7l2Pwl9VXXZpomT0JMRaPKaPQ1rGOjvA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Book Now</a><button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></div></div></nav>
 <div class="menu" id="menu"></div>
@@ -120,7 +145,7 @@ footer.f{position:relative;z-index:1;padding-bottom:calc(110px + env(safe-area-i
 </section></div>
 
 <div class="pane" id="p-contact"><section class="s wrap"><h2 class="t rv">Contact <em>Us</em></h2><p class="sub rv">Questions about tickets or events? Reach out, we are happy to help.</p>
- <div class="glass rv" style="margin-bottom:18px"><h3 style="font-size:26px">Culprit Jaipur</h3><p class="pre" id="cinfo"></p></div>
+ <div class="glass rv" style="margin-bottom:18px"><h3 style="font-size:28px;margin-bottom:6px">Culprit Jaipur</h3><div class="crow"><small>WhatsApp</small><a id="ci-wa" target="_blank" rel="noopener"></a></div><div class="crow"><small>Email</small><a id="ci-em"></a></div><div class="crow"><small>Instagram</small><span id="ci-ig"></span></div></div>
  <div class="cta rv" style="justify-content:flex-start"><a class="btn bk" href="https://docs.google.com/forms/d/e/1FAIpQLSfxDSMcXiTs2GmqkT7l2Pwl9VXXZpomT0JMRaPKaPQ1rGOjvA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Book Now</a><a class="btn ghost" id="cwa" target="_blank" rel="noopener">WhatsApp Us</a><a class="btn ghost" id="cem">Email Us</a><a class="btn ghost" id="cig" target="_blank" rel="noopener">Follow Us on Instagram</a></div>
  <p class="pre" id="ignote" style="margin-top:10px;font-size:13px"></p>
  <h3 style="font-size:22px;margin:34px 0 12px">Share this website</h3><div class="share"></div></section></div>
@@ -129,9 +154,12 @@ footer.f{position:relative;z-index:1;padding-bottom:calc(110px + env(safe-area-i
 </main>
 
 <footer class="f"><div class="wrap"><div class="cols">
- <div><b class="brand" style="font-size:22px">CULPRIT <b>JAIPUR</b></b><p class="pre" style="margin:8px 0 14px">We Create. You Celebrate.</p><div class="share"></div><p style="margin-top:14px"><a class="btn bk" href="https://docs.google.com/forms/d/e/1FAIpQLSfxDSMcXiTs2GmqkT7l2Pwl9VXXZpomT0JMRaPKaPQ1rGOjvA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Book Now</a></p></div>
- <div><b>Quick Links</b><span id="flinks"></span></div>
- <div><b>Contact</b><a id="fwa" target="_blank" rel="noopener"></a><a id="fem"></a><span class="pre" id="fig"></span></div></div>
+ <div class="fcol"><b class="brand" style="font-size:24px">CULPRIT <b>JAIPUR</b></b><p class="pre" style="margin:8px 0 18px">We Create. You Celebrate.</p>
+  <a class="btn bk" href="https://docs.google.com/forms/d/e/1FAIpQLSfxDSMcXiTs2GmqkT7l2Pwl9VXXZpomT0JMRaPKaPQ1rGOjvA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Book Now</a>
+  <div class="soc" id="soc"></div>
+  <div class="fshare"><small>Share this website</small><div class="share"></div></div></div>
+ <div class="lk"><b class="h">Quick Links</b><span id="flinks"></span></div>
+ <div class="lk"><b class="h">Contact</b><a id="fwa" target="_blank" rel="noopener"></a><a id="fem"></a><span class="pre" id="fig"></span></div></div>
  <p class="flegal"><span>© 2026 Culprit Jaipur. All Rights Reserved.</span><a href="#terms" data-t="terms">Terms &amp; Conditions</a></p></div></footer>
 <a class="fab" id="fab" target="_blank" rel="noopener" aria-label="Chat with Culprit Jaipur on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.4.1.1.1.6-.1 1.2z"/></svg></a>
 <div class="toasts" id="toasts" aria-live="polite"></div>
@@ -169,22 +197,32 @@ function toast(m, err) { const d = document.createElement('div'); d.className = 
 const TABS = [['home', 'Home'], ['book', 'Book Tickets'], ['events', 'Upcoming Events'], ['parties', 'Previous Parties'], ['about', 'About Us'], ['contact', 'Contact Us'], ['terms', 'Terms & Conditions']];
 const META = { home: 'Culprit Jaipur | We Create. You Celebrate.', book: 'Book Tickets | Culprit Jaipur', events: 'Upcoming Events | Culprit Jaipur', parties: 'Previous Parties | Culprit Jaipur', about: 'About Us | Culprit Jaipur', contact: 'Contact Us | Culprit Jaipur', terms: 'Terms & Conditions | Culprit Jaipur' };
 const links = TABS.map(([k, l]) => `<a href="#${k}" data-t="${k}">${l}</a>`).join('');
-$('tabs').innerHTML = links + '<span class="ind" id="ind"></span>'; $('menu').innerHTML = links; $('flinks').innerHTML = links;
+$('tabs').innerHTML = links + '<span class="ind" id="ind" style="transition:none"></span>'; $('menu').innerHTML = links; $('flinks').innerHTML = links;
 $('tick').textContent = 'WE CREATE • YOU CELEBRATE • CULPRIT JAIPUR • '.repeat(8);
 $('burger').onclick = () => { const o = $('menu').classList.toggle('on'); $('burger').classList.toggle('on', o); $('burger').setAttribute('aria-expanded', o); };
 
+const place = () => { const a = document.querySelector('#tabs a.on'), i = $('ind'); if (a) { i.style.left = a.offsetLeft + 12 + 'px'; i.style.width = a.offsetWidth - 24 + 'px'; } };
+const toTop = () => { const d = document.documentElement; d.style.scrollBehavior = 'auto'; window.scrollTo(0, 0); d.style.scrollBehavior = ''; };
+const closeMenu = () => { $('menu').classList.remove('on'); $('burger').classList.remove('on'); $('burger').setAttribute('aria-expanded', 'false'); };
+let firstShow = true;
 function show(t) {
   if (!TABS.some(x => x[0] === t)) t = 'book';
   TABS.forEach(([k]) => $('p-' + k).classList.toggle('on', k === t));
   document.querySelectorAll('[data-t]').forEach(a => a.classList.toggle('on', a.dataset.t === t));
-  $('menu').classList.remove('on'); $('burger').classList.remove('on'); document.title = META[t];
-  const a = document.querySelector('#tabs a.on'), i = $('ind'); if (a) { i.style.left = a.offsetLeft + 12 + 'px'; i.style.width = a.offsetWidth - 24 + 'px'; }
-  window.scrollTo({ top: 0 });
-  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: .12 });
-  document.querySelectorAll('#p-' + t + ' .rv').forEach(n => io.observe(n));
+  closeMenu(); document.title = META[t]; place(); toTop();
+  const items = [...document.querySelectorAll('#p-' + t + ' .rv')];
+  document.querySelectorAll('#p-' + t + ' .grid > .rv').forEach((n, k) => { n.style.transitionDelay = k * 70 + 'ms'; });
+  const reveal = n => { n.classList.add('in'); setTimeout(() => n.classList.add('done'), 1000); };
+  if (!('IntersectionObserver' in window)) items.forEach(reveal);
+  else { const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { reveal(x.target); io.unobserve(x.target); } }), { threshold: .12, rootMargin: '0px 0px -5% 0px' }); items.forEach(n => { if (!n.classList.contains('in')) io.observe(n); }); }
+  if (!firstShow) { const h = document.querySelector('#p-' + t + ' h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
+  firstShow = false;
 }
 window.addEventListener('hashchange', () => show(location.hash.slice(1)));
-window.addEventListener('resize', () => show(location.hash.slice(1) || 'book'));
+window.addEventListener('resize', place);   // only re-position the underline; never jump the page
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+document.addEventListener('click', e => { if ($('menu').classList.contains('on') && !e.target.closest('#menu,#burger')) closeMenu(); });
+window.addEventListener('scroll', () => document.querySelector('nav.top').classList.toggle('sc', window.scrollY > 10), { passive: true });
 
 /* ----- tickets (information + Book Now) ----- */
 const E = CONFIG.event;
@@ -192,7 +230,7 @@ const BK = `href="${BOOK_URL}" target="_blank" rel="noopener noreferrer"`;
 if (E.name || E.date || E.venue) $('evh').innerHTML = `<h3 style="font-size:30px">${esc(E.name)}</h3><p class="pre">${esc([E.date ? fdate(E.date) + ' · ' + ftime(E.date) : '', E.venue].filter(Boolean).join(' · '))}</p>`;
 if (E.date && new Date(E.date) > new Date()) {
   $('cdw').innerHTML = '<div class="cd" id="cd"></div>';
-  const tick = () => { const t = Math.max(0, new Date(E.date) - Date.now()), v = [Math.floor(t / 864e5), Math.floor(t / 36e5) % 24, Math.floor(t / 6e4) % 60, Math.floor(t / 1e3) % 60], l = ['Days', 'Hours', 'Minutes', 'Seconds'];
+  const tick = () => { if (document.hidden) return; const t = Math.max(0, new Date(E.date) - Date.now()), v = [Math.floor(t / 864e5), Math.floor(t / 36e5) % 24, Math.floor(t / 6e4) % 60, Math.floor(t / 1e3) % 60], l = ['Days', 'Hours', 'Minutes', 'Seconds'];
     $('cd').innerHTML = v.map((x, i) => `<div><span class="num">${String(x).padStart(2, '0')}</span><small>${l[i]}</small></div>`).join(''); }; tick(); setInterval(tick, 1000);
 }
 $('pol').textContent = POLICY;
@@ -210,13 +248,14 @@ CONFIG.tickets.forEach(t => {
 ['home', 'events', 'parties', 'about', 'contact'].forEach(k => { const b = document.createElement('div'); b.className = 'band rv'; b.innerHTML = `<h3>Ready for the next night?</h3><a class="btn big bk" ${BK}>Book Now</a>`; if (k === 'home') { const w = document.createElement('div'); w.className = 'wrap'; w.style.paddingBottom = '10px'; w.appendChild(b); $('p-home').appendChild(w); } else { $('p-' + k).querySelector('section').appendChild(b); } });
 
 /* ----- events, gallery, contact, terms ----- */
-$('evl').innerHTML = CONFIG.events.length ? CONFIG.events.map(v => `<article class="glass ev rv"><div class="po">${v.poster ? `<img src="${esc(v.poster)}" alt="${esc(v.name)} poster" loading="lazy">` : esc(v.name.slice(0, 1))}</div><div class="bd"><h3 style="font-size:30px">${esc(v.name)}</h3><p style="color:var(--acc2);font-weight:600;margin:6px 0">${v.date ? fdate(v.date) + ' · Starts ' + ftime(v.date) : 'Date to be announced'}${v.venue ? ' · ' + esc(v.venue) : ''}</p><p class="pre">${esc(v.description)}</p>${v.ticketed === false ? '<div class="chips"><span>Tickets coming soon</span></div>' : '<div class="chips">' + CONFIG.tickets.map(t => `<span>${esc(t.name)} ${rs(t.price)}${t.soldOut ? ' · SOLD OUT' : ''}</span>`).join('') + `</div><p style="margin-top:14px"><a class="btn bk" ${BK}>Book Now</a></p>`}</div></article>`).join('')
+$('evl').innerHTML = CONFIG.events.length ? CONFIG.events.map(v => `<article class="glass ev rv"><div class="po">${v.poster ? `<img src="${esc(v.poster)}" alt="${esc(v.name)} poster" loading="lazy" decoding="async">` : esc(v.name.slice(0, 1))}</div><div class="bd"><h3 style="font-size:30px">${esc(v.name)}</h3><p style="color:var(--acc2);font-weight:600;margin:6px 0">${v.date ? fdate(v.date) + ' · Starts ' + ftime(v.date) : 'Date to be announced'}${v.venue ? ' · ' + esc(v.venue) : ''}</p><p class="pre">${esc(v.description)}</p>${v.ticketed === false ? '<div class="chips"><span>Tickets coming soon</span></div>' : '<div class="chips">' + CONFIG.tickets.map(t => `<span>${esc(t.name)} ${rs(t.price)}${t.soldOut ? ' · SOLD OUT' : ''}</span>`).join('') + `</div><p style="margin-top:14px"><a class="btn bk" ${BK}>Book Now</a></p>`}</div></article>`).join('')
   : '<div class="soon rv"><h3>Coming Soon</h3><p class="pre">Our next event is being planned. Check back soon or message us on WhatsApp.</p></div>';
-$('gl').innerHTML = CONFIG.gallery.length ? '<div class="gal">' + CONFIG.gallery.map(g => `<figure class="glass it rv">${g.type === 'video' ? `<video src="${esc(g.src)}" controls playsinline preload="metadata"></video>` : `<img src="${esc(g.src)}" alt="${esc(g.title || g.event || 'Party photo')}" loading="lazy" data-lb="${esc(g.src)}">`}<figcaption class="cap"><b>${esc(g.title || g.event)}</b><div class="pre" style="font-size:13px">${esc([g.title ? g.event : '', g.date ? fdate(g.date) : ''].filter(Boolean).join(' · '))}</div>${g.caption ? `<p class="pre" style="font-size:14px">${esc(g.caption)}</p>` : ''}</figcaption></figure>`).join('') + '</div>'
+$('gl').innerHTML = CONFIG.gallery.length ? '<div class="gal">' + CONFIG.gallery.map(g => `<figure class="glass it rv">${g.type === 'video' ? `<video src="${esc(g.src)}" controls playsinline preload="metadata"></video>` : `<img src="${esc(g.src)}" alt="${esc(g.title || g.event || 'Party photo')}" loading="lazy" decoding="async" data-lb="${esc(g.src)}">`}<figcaption class="cap"><b>${esc(g.title || g.event)}</b><div class="pre" style="font-size:13px">${esc([g.title ? g.event : '', g.date ? fdate(g.date) : ''].filter(Boolean).join(' · '))}</div>${g.caption ? `<p class="pre" style="font-size:14px">${esc(g.caption)}</p>` : ''}</figcaption></figure>`).join('') + '</div>'
   : '<div class="soon rv"><h3>Coming Soon</h3><p class="pre">Photos and videos from our parties will appear here.</p></div>';
 document.addEventListener('click', e => { const s = e.target.dataset && e.target.dataset.lb; if (s) { $('lbi').src = s; $('lb').classList.add('on'); } });
 $('lb').onclick = () => $('lb').classList.remove('on');
-$('cinfo').textContent = `WhatsApp: ${wa10}\nEmail: ${CONFIG.email}\nInstagram: @culprit.jaipur`;
+$('ci-wa').href = wa; $('ci-wa').textContent = wa10; $('ci-em').href = 'mailto:' + CONFIG.email; $('ci-em').textContent = CONFIG.email;
+$('ci-ig').innerHTML = CONFIG.instagram ? `<a href="${esc(CONFIG.instagram)}" target="_blank" rel="noopener">@culprit.jaipur</a>` : 'Culprit Jaipur';
 $('cwa').href = wa; $('cem').href = 'mailto:' + CONFIG.email; $('fab').href = wa;
 if (CONFIG.instagram) { $('cig').href = CONFIG.instagram; $('fig').innerHTML = `<a href="${esc(CONFIG.instagram)}" target="_blank" rel="noopener">Instagram: @culprit.jaipur</a>`; } else { $('cig').setAttribute('aria-disabled', 'true'); $('ignote').textContent = 'Instagram link coming soon.'; $('fig').textContent = 'Instagram: Culprit Jaipur'; }
 $('fwa').href = wa; $('fwa').textContent = 'WhatsApp: ' + wa10; $('fem').href = 'mailto:' + CONFIG.email; $('fem').textContent = CONFIG.email;
@@ -229,7 +268,10 @@ $('terms').innerHTML = [
  ['6. Changes to events', 'The organiser reserves the right to modify event details, including the schedule, venue, line-up or timings, when necessary.'],
  ['7. Contact', `Questions about these terms? Contact us on WhatsApp ${wa10} or at ${CONFIG.email}.`]
 ].map(([t, p], i) => `<details class="rv"${i < 3 ? ' open' : ''}><summary>${t}</summary><p class="pre">${esc(p)}</p></details>`).join('');
-const shareHtml = '<p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn ghost" data-sh="wa">Share on WhatsApp</button><button class="btn ghost" data-sh="link">Share / copy link</button></p>';
+const shareHtml = '<p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn ghost sm" data-sh="wa">Share on WhatsApp</button><button class="btn ghost sm" data-sh="link">Share / copy link</button></p>';
+$('soc').innerHTML = `<a href="${wa}" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.4.1.1.1.6-.1 1.2z"/></svg></a>` +
+  (CONFIG.instagram ? `<a href="${esc(CONFIG.instagram)}" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>` : '') +
+  `<a href="mailto:${CONFIG.email}" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>`;
 document.querySelectorAll('.share').forEach(n => n.innerHTML = shareHtml);
 document.addEventListener('click', async e => {
   const k = e.target.dataset && e.target.dataset.sh; if (!k) return; const url = location.origin + location.pathname;
@@ -238,6 +280,7 @@ document.addEventListener('click', async e => {
   else { try { await navigator.clipboard.writeText(url); toast('Link copied'); } catch (_) { toast('Copy the link from your address bar', 1); } }
 });
 show(location.hash.slice(1) || 'book');
+requestAnimationFrame(() => requestAnimationFrame(() => { $('ind').style.transition = ''; }));
 </script>
 </body>
 </html>
